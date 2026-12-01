@@ -22,7 +22,7 @@ secrets or a build step, and it can't trigger side effects. You get every endpoi
 query parameters and request bodies, all filled with example values that pass your validation. You also get
 authentication setup and a login request that saves the token for you.
 
-Made by [Shwastik Tech Solutions Pvt Ltd](https://swastik.ai). Also available for Python (Django, Flask, FastAPI):
+Made by [Shwastik Tech Solutions Pvt Ltd](https://shwastik.com). Also available for Python (Django, Flask, FastAPI):
 [`pip install routeman`](https://pypi.org/project/routeman/).
 
 ---
