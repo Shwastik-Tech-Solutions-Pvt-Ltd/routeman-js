@@ -165,4 +165,4 @@ request to it. Every request must be accepted: no 5xx, no 404, no validation err
 
 ## License
 
-MIT © [Shwastik Tech Solutions Pvt Ltd](https://swastik.ai)
+MIT © [Shwastik Tech Solutions Pvt Ltd](https://shwastik.com)
